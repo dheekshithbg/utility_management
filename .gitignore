@@ -1,0 +1,29 @@
+# Compiled Java classes
+*.class
+
+# Logs
+*.log
+
+# Build directories
+/target/
+/build/
+/out/
+
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+
+# IDE specific
+.idea/
+.vscode/
+*.iml
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
